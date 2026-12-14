@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <com.arun.aurora.LiveWallpaperView android:id="@+id/wallpaper"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <View android:id="@+id/veil" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="#55FFFFFF" android:visibility="gone" />
+
+    <View android:id="@+id/scrim" android:layout_width="match_parent" android:layout_height="340dp"
+        android:layout_gravity="bottom" android:background="@drawable/scrim" />
+
+    <LinearLayout android:id="@+id/topBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="52dp" android:paddingEnd="52dp" android:paddingTop="26dp">
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+
+            <TextView android:id="@+id/clock" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_primary" android:textSize="42sp" android:textStyle="bold"
+                android:letterSpacing="0.01" android:shadowColor="#66000000" android:shadowDy="3" android:shadowRadius="10" />
+
+            <TextView android:id="@+id/date" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary" android:textSize="14sp" android:letterSpacing="0.08"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/topIcons" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/panel" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="vertical" android:paddingBottom="18dp"
+        android:clipChildren="false" android:clipToPadding="false">
+
+        <TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:textColor="@color/text_primary" android:textSize="30sp"
+            android:textStyle="bold" android:letterSpacing="0.01"
+            android:shadowColor="#66000000" android:shadowDy="2" android:shadowRadius="8" />
+
+        <TextView android:id="@+id/tvSub" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:textColor="@color/text_secondary" android:textSize="13sp"
+            android:letterSpacing="0.06" android:layout_marginTop="2dp" />
+
+        <LinearLayout android:id="@+id/catRow" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center" android:paddingTop="14dp" />
+
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/slider"
+            android:layout_width="match_parent" android:layout_height="152dp"
+            android:clipToPadding="false" android:clipChildren="false" android:scrollbars="none" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/quickPanel" android:layout_width="660dp" android:layout_height="wrap_content"
+        android:layout_gravity="top|end" android:layout_marginTop="78dp" android:layout_marginEnd="44dp"
+        android:orientation="vertical" android:visibility="gone" android:padding="18dp" />
+
+    <LinearLayout android:id="@+id/remotePanel" android:layout_width="252dp" android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|end" android:layout_marginEnd="66dp"
+        android:orientation="vertical" android:visibility="gone" android:padding="14dp" />
+
+    <FrameLayout android:id="@+id/splash" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@drawable/bg_default">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:orientation="vertical" android:gravity="center">
+            <TextView android:id="@+id/splashText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="KPM TV" android:textColor="#F2F5FF" android:textSize="104sp" android:textStyle="bold"
+                android:letterSpacing="0.12" />
+            <TextView android:id="@+id/splashSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="launcher" android:textColor="#7C8BB5" android:textSize="15sp"
+                android:letterSpacing="0.4" android:layout_marginTop="-6dp" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>
